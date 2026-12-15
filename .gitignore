@@ -1,0 +1,34 @@
+# Local research archive, personal materials and earlier experiments
+/.planning/
+/artifacts/
+/doc/
+/voiceops/
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/secrets/
+
+# Local meeting data and media
+/recordings/
+/transcripts/
+/minutes/
+/sessions/
+*.wav
+*.aiff
+*.m4a
+*.mp3
+*.mp4
+*.mov
+*.webm
+*.log
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
